@@ -30,6 +30,7 @@
   repos:
     - {name: nro45-interfaces, url: https://github.com/nobeyama-radio-observatory/nro45-interfaces}
     - {name: tz230-firstlight, url: https://github.com/ars096/tz230-firstlight}
+    - {name: Lettuce, url: https://github.com/nobeyama-radio-observatory/Lettuce}
   docs:
     - nobs の使い方（各タブの説明への入口） https://www.nro.nao.ac.jp/projects/45m/observations/nobs/
     - 便利ツール（仰角と回転角、観測点の確認） https://www.nro.nao.ac.jp/projects/45m/observations/manuals-2/
@@ -60,6 +61,8 @@
     2027〜2028年度の計算機の更新に含める。保守に1名を割り当てる予定（聞き取り2026-12-11 問1）
   owner_role: 計算機グループ
   maintainers: 0
+  repos:
+    - {name: Lettuce, url: https://github.com/nobeyama-radio-observatory/Lettuce}
   docs:
     - 観測計画の立案方法 https://www.nro.nao.ac.jp/projects/45m/proposals/how2plan/
     - 積分時間の見積もり（Time Estimator） https://www.nro.nao.ac.jp/projects/45m/proposals/time-estimator/
