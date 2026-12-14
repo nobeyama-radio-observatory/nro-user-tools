@@ -55,24 +55,30 @@
   name: 観測計画の立案のツール（積分時間の見積もりの計算ページ、仰角と回転角の確認ツール）
   kind: ソフトウェア
   status: 運用中
-  maintenance: {by: なし, condition: 保守されていない。新しい受信機に対応していない, effort: 未記入}
+  maintenance: {by: 所内, condition: Lettuce に置き換えている。第 1 段を公開し、いまのツールはまだ止めていない, effort: 未記入}
   renewal: >-
     動いている所内の web サーバーを廃止する予定で、移行が喫緊の課題。当初予定した廃止の期限はすでに過ぎており、できるだけ早く廃止したい。
-    2027〜2028年度の計算機の更新に含める。保守に1名を割り当てる予定（聞き取り2026-12-11 問1）
+    2027〜2028年度の計算機の更新に含める。保守に1名を割り当てる予定（聞き取り2026-12-11 問1）。
+    置き換え先の Lettuce の第 1 段（積分時間の見積もり、仰角と回転角の図）を、2026-12-14 に観測所の web サイトのレンタルサーバーで公開した（版 v0.1.0。聞き取り2026-12-14 問1）
   owner_role: 計算機グループ
-  maintainers: 0
+  maintainers: 1
   repos:
     - {name: Lettuce, url: https://github.com/nobeyama-radio-observatory/Lettuce}
   docs:
     - 観測計画の立案方法 https://www.nro.nao.ac.jp/projects/45m/proposals/how2plan/
     - 積分時間の見積もり（Time Estimator） https://www.nro.nao.ac.jp/projects/45m/proposals/time-estimator/
     - 便利ツール（仰角と回転角、観測点の確認） https://www.nro.nao.ac.jp/projects/45m/observations/manuals-2/ （2026-12-11 に確認）
+    - Lettuce（置き換え先。積分時間の見積もり、仰角と回転角の図） https://www.nro.nao.ac.jp/u/projects/45m/tools/Lettuce/ （2026-12-14 に確認）
   sources:
     - 資料の所在：ハブの users/README.md
-    - 担当、保守、担い手の数、動いている場所、更新の見込み：聞き取り2026-12-11 問1
+    - 担当、保守、動いている場所、更新の見込み：聞き取り2026-12-11 問1
+    - Lettuce の公開、担い手の数：聞き取り2026-12-14 問1
+    - いまのツールの形（見積もりは CGI、便利ツールはログインして動かす Python の GUI のスクリプト）：上の docs の公開ページ（2026-12-11 に確認）
   note: >-
     利用者の流れの段 1（観測計画の立案）の部品。見積もりの結果は観測提案に貼る（ハブの users/README.md）。
-    便利ツールのうち観測点の確認は、観測指示書の作成（tool-obs-script）にも使う。動いている web サーバーそのものは、どの台帳にも id がない
+    いまのツールは2つの形をしている。積分時間の見積もりは所内の web サーバーの CGI で、便利ツールは観測所のサーバーにログインして動かす Python の GUI のスクリプトである（公開ページ）。
+    便利ツールのうち観測点の確認は、観測指示書の作成（tool-obs-script）にも使う。動いている web サーバーそのものは、どの台帳にも id がない。
+    Lettuce は、見積もりと仰角と回転角の図をブラウザの中だけで計算する web ページとして置き換えた。観測点の確認は、Lettuce の第 2 段（指示書の作成ツール）で置き換える
 
 - id: tool-proposal-form
   name: 観測提案の受け付けのしくみ（提案の様式と提出）
